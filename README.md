@@ -17,3 +17,6 @@ Browse through the list of projects below or search for specific topics.
 ### [Project Name](project-link)
 Brief description of the project and why you found it interesting.
 -->
+
+### [LangBot](https://github.com/langbot-app/LangBot)
+LangBot 是一个开源的大语言模型原生即时通信机器人开发平台，旨在提供开箱即用的 IM 机器人开发体验，具有 Agent、RAG、MCP 等多种 LLM 应用功能，适配全球主流即时通信平台，并提供丰富的 API 接口，支持自定义开发。支持 QQ、微信、飞书、Discord、Telegram 等平台，具有 Web 管理面板和插件扩展功能。
